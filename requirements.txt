@@ -1,0 +1,14 @@
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+openai>=2.0.0
+python-dotenv>=1.0.0
+pydantic>=2.8.0
+python-multipart>=0.0.9
+
+# Local semantic memory
+chromadb>=0.6.3
+sentence-transformers>=3.4.1
+
+# Voice Engine v6: local speech recognition + Uzbek speech synthesis
+faster-whisper>=1.1.0
+gapiring>=0.2.0
